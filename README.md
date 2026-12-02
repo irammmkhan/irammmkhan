@@ -1,55 +1,92 @@
 <div align="center">
 
+<img src="assets/banner.png" width="100%" alt="Iram Khan Banner"/>
+
 # IRAM KHAN
 
-### SOFTWARE DEVELOPER | AI/ML | ROBOTICS
+### SOFTWARE DEVELOPER | AI/ML | ROBOTICS | UI/UX DESIGNER
 
-<em>Code • Build • Innovate</em>
+*Code • Design • Build • Innovate*
 
-<img src="https://img.shields.io/badge/Python-800020?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%2FML-800020?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Robotics-800020?style=for-the-badge&logo=robot&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-800020?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Software_Development-800020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%2FML-800020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Robotics-800020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/UI%2FUX_Design-800020?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🥀 About Me
+## 🥀 01. ABOUT ME
 
-Hey! I'm Iram Khan, a BCA graduate passionate about technology, software development, Artificial Intelligence and Robotics.
+Hey! I'm **Iram Khan**, a BCA graduate passionate about technology, software development and creative digital experiences.
 
-- 💻 Exploring software development.
-- 🤖 Interested in AI and Machine Learning.
-- 🧠 Learning Python and intelligent systems.
-- 🚀 Building projects and improving my technical skills.
-
----
-
-## 🛠️ Technology & Tools
-
-| Category | Technologies |
-|---|---|
-| Programming | Python, Java, C++ |
-| Web | HTML, CSS |
-| Tools | Git, GitHub, VS Code |
-| Interests | AI/ML, Robotics, Software Engineering |
+- 💻 Software Development & Engineering
+- 🤖 Artificial Intelligence & Machine Learning
+- ⚙️ Robotics & Intelligent Systems
+- 🎨 UI/UX Design & User Experience
+- 🖌️ Designing interfaces using Figma and Sketch
+- 🚀 Turning creative ideas into meaningful solutions
 
 ---
 
-## 🚀 Featured Projects
+## ⚒️ 02. TECH STACK
 
-*Projects will be added here as you build and publish them.*
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css&theme=dark"/>
+
+### Design Tools
+
+<img src="https://skillicons.dev/icons?i=figma,sketch&theme=dark"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 ---
 
-## 📊 GitHub
+## 🎨 03. UI/UX DESIGN
+
+I believe great design is not just about appearance. It's about creating experiences that are intuitive, accessible and meaningful.
+
+- User Interface Design
+- User Experience Design
+- Wireframing
+- Prototyping
+- Visual Design
+- Creative Problem Solving
+
+**Design Tools:** Figma | Sketch
+
+---
+
+## 🚀 04. FEATURED PROJECTS
+
+### 🎨 UI/UX Design Portfolio
+Creative interfaces, wireframes and digital experiences.
+
+### 🤖 AI & Machine Learning
+Exploring intelligent applications and machine learning concepts.
+
+### ⚙️ Robotics & Automation
+Learning robotics, automation and intelligent systems.
+
+---
+
+## 🧠 05. CURRENT INTERESTS
+
+`Artificial Intelligence` · `Machine Learning` · `Robotics` · `Software Engineering` · `UI/UX Design` · `Human-Computer Interaction`
+
+---
+
+## 📊 06. GITHUB
 
 <div align="center">
 
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=irammmkhan&color=800020&style=flat-square)
+<img src="https://github-readme-stats.vercel.app/api?username=irammmkhan&show_icons=true&theme=dark&title_color=DC143C&icon_color=800020&text_color=FFFFFF&bg_color=0D0D0D&border_color=800020" width="90%"/>
 
-**Always learning. Always building.**
+<img src="https://streak-stats.demolab.com?user=irammmkhan&theme=dark&background=0D0D0D&ring=800020&fire=DC143C&currStreakLabel=DC143C&border=800020" width="90%"/>
 
 </div>
 
@@ -57,20 +94,8 @@ Hey! I'm Iram Khan, a BCA graduate passionate about technology, software develop
 
 <div align="center">
 
-### LET'S BUILD SOMETHING AMAZING. 🖤
+### 🥀 LET'S BUILD A SMARTER TOMORROW
+
+**Design with purpose. Code with passion.**
 
 </div>
-<!--
-**irammmkhan/irammmkhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
