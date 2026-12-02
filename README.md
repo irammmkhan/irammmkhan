@@ -61,7 +61,7 @@ I believe great design is not just about appearance. It's about creating experie
 
 ---
 
-## 🚀 04. FEATURED PROJECTS
+##  04. FEATURED PROJECTS
 
 ### 🎨 UI/UX Design Portfolio
 Creative interfaces, wireframes and digital experiences.
