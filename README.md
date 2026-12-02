@@ -21,12 +21,12 @@
 
 Hey! I'm **Iram Khan**, a BCA graduate passionate about technology, software development and creative digital experiences.
 
-- 💻 Software Development & Engineering
-- 🤖 Artificial Intelligence & Machine Learning
-- ⚙️ Robotics & Intelligent Systems
-- 🎨 UI/UX Design & User Experience
-- 🖌️ Designing interfaces using Figma and Sketch
-- 🚀 Turning creative ideas into meaningful solutions
+- Software Development & Engineering
+- Artificial Intelligence & Machine Learning
+- Robotics & Intelligent Systems
+- UI/UX Design & User Experience
+-  Designing interfaces using Figma and Sketch
+- Turning creative ideas into meaningful solutions
 
 ---
 
