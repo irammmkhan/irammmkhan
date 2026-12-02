@@ -17,7 +17,7 @@
 
 ---
 
-## 🥀 01. ABOUT ME
+##  01. ABOUT ME
 
 Hey! I'm **Iram Khan**, a BCA graduate passionate about technology, software development and creative digital experiences.
 
@@ -30,7 +30,7 @@ Hey! I'm **Iram Khan**, a BCA graduate passionate about technology, software dev
 
 ---
 
-## ⚒️ 02. TECH STACK
+##  02. TECH STACK
 
 ### Programming Languages
 
@@ -46,7 +46,7 @@ Hey! I'm **Iram Khan**, a BCA graduate passionate about technology, software dev
 
 ---
 
-## 🎨 03. UI/UX DESIGN
+##  03. UI/UX DESIGN
 
 I believe great design is not just about appearance. It's about creating experiences that are intuitive, accessible and meaningful.
 
@@ -74,13 +74,13 @@ Learning robotics, automation and intelligent systems.
 
 ---
 
-## 🧠 05. CURRENT INTERESTS
+##  05. CURRENT INTERESTS
 
 `Artificial Intelligence` · `Machine Learning` · `Robotics` · `Software Engineering` · `UI/UX Design` · `Human-Computer Interaction`
 
 ---
 
-## 📊 06. GITHUB
+##  06. GITHUB
 
 <div align="center">
 
@@ -94,7 +94,7 @@ Learning robotics, automation and intelligent systems.
 
 <div align="center">
 
-### 🥀 LET'S BUILD A SMARTER TOMORROW
+###  LET'S BUILD A SMARTER TOMORROW
 
 **Design with purpose. Code with passion.**
 
